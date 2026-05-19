@@ -25,8 +25,9 @@ public class Vertice<T> {
     public void setArestasSaida(List<Aresta<T>> arestasSaida) {
         this.arestasSaida = arestasSaida;
     }
-    public void adicionarArestaSaida(Aresta<T> aresta){
-    arestasSaida.add(aresta);
+
+    public void adicionarArestaSaida(Aresta<T> aresta) {
+        arestasSaida.add(aresta);
     }
 
 }
